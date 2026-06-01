@@ -1,0 +1,344 @@
+:root{
+    --bg:#0b1220;
+    --sidebar:#0f172a;
+    --card:#111827;
+    --border:#1f2937;
+    --text:#f3f4f6;
+    --muted:#94a3b8;
+    --accent:#22c55e;
+    --accent-light:#4ade80;
+    --blue:#38bdf8;
+}
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Inter,Segoe UI,Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    min-height:100vh;
+}
+
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+.sidebar{
+    width:320px;
+    background:var(--sidebar);
+    border-right:1px solid var(--border);
+    padding:28px;
+    position:sticky;
+    top:0;
+    height:100vh;
+}
+
+.sidebar-header{
+    margin-bottom:24px;
+}
+
+.sidebar-header h2{
+    font-size:28.6px;
+    margin-bottom:8px;
+}
+
+.sidebar-header p{
+    color:var(--muted);
+    font-size:18.2px;
+    line-height:1.6;
+}
+
+.form-group{
+    margin-bottom:18px;
+}
+
+.sidebar label{
+    display:block;
+    margin-bottom:8px;
+    color:var(--muted);
+    font-size:16.9px;
+    font-weight:600;
+}
+
+.sidebar input,
+.sidebar select{
+    width:100%;
+    padding:12px 14px;
+    border-radius:10px;
+    border:1px solid var(--border);
+    background:#0b1220;
+    color:white;
+    font-size:18.2px;
+}
+
+.sidebar input:focus,
+.sidebar select:focus{
+    outline:none;
+    border-color:var(--blue);
+}
+
+.sidebar button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:var(--accent);
+    color:#052e16;
+    font-weight:700;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.sidebar button:hover{
+    background:var(--accent-light);
+    transform:translateY(-1px);
+}
+
+.status-box{
+    margin-top:16px;
+    padding:12px;
+    border-radius:10px;
+    background:#111827;
+    color:var(--muted);
+    border:1px solid var(--border);
+    font-size:18.2px;
+}
+
+/* ==========================
+   MAIN
+========================== */
+
+.main{
+    flex:1;
+    padding:40px;
+    max-width:1400px;
+    margin:auto;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+    margin-bottom:28px;
+}
+
+.hero h1{
+    font-size:54.6px;
+    font-weight:700;
+    margin-bottom:8px;
+}
+
+.hero-subtitle{
+    color:var(--muted);
+    font-size:20.8px;
+    line-height:1.7;
+}
+
+/* ==========================
+   WORKFLOW
+========================== */
+
+.workflow-card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+
+    background:var(--card);
+    border:1px solid var(--border);
+
+    border-radius:16px;
+    padding:24px;
+    margin-bottom:28px;
+}
+
+.workflow-step{
+    flex:1;
+    text-align:center;
+}
+
+.workflow-step span{
+    display:block;
+    font-size:36.4px;
+    margin-bottom:8px;
+}
+
+.workflow-step p{
+    color:var(--muted);
+    font-size:18.2px;
+}
+
+.workflow-arrow{
+    color:var(--blue);
+    font-size:31.2px;
+}
+
+/* ==========================
+   CARDS
+========================== */
+
+.card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:18px;
+    padding:24px;
+    margin-bottom:24px;
+    box-shadow:
+        0 4px 12px rgba(0,0,0,.25);
+}
+
+.card-header{
+    margin-bottom:20px;
+}
+
+.card-header h3{
+    font-size:28.6px;
+}
+
+.card-badge{
+    display:inline-block;
+
+    background:rgba(56,189,248,.15);
+    color:var(--blue);
+
+    padding:4px 10px;
+    border-radius:999px;
+
+    font-size:14.3px;
+    font-weight:700;
+    letter-spacing:.5px;
+
+    margin-bottom:10px;
+}
+
+/* ==========================
+   OUTPUT SECTIONS
+========================== */
+
+.result-item{
+    margin-bottom:24px;
+}
+
+.result-label{
+    font-size:15.6px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    color:var(--blue);
+    margin-bottom:8px;
+    font-weight:700;
+}
+
+.result-value{
+    color:#e5e7eb;
+    line-height:1.8;
+    font-size:19.5px;
+}
+
+/* ==========================
+   BULLET LISTS
+========================== */
+
+.risk-list{
+    padding-left:20px;
+}
+
+.risk-list li{
+    margin-bottom:12px;
+    line-height:1.8;
+    color:#e5e7eb;
+}
+
+/* ==========================
+   METRICS
+========================== */
+
+.metrics-row{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px;
+    margin-bottom:24px;
+}
+
+.metric-card{
+    background:#0b1220;
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:18px;
+}
+
+.metric-label{
+    color:var(--muted);
+    font-size:15.6px;
+    text-transform:uppercase;
+    margin-bottom:8px;
+}
+
+.metric-value{
+    font-size:28.6px;
+    font-weight:700;
+    color:white;
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0b1220;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#1f2937;
+    border-radius:999px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:1100px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        height:auto;
+        position:relative;
+    }
+
+    .workflow-card{
+        flex-direction:column;
+    }
+
+    .workflow-arrow{
+        transform:rotate(90deg);
+    }
+
+    .metrics-row{
+        grid-template-columns:1fr;
+    }
+
+    .main{
+        padding:20px;
+    }
+
+    .hero h1{
+        font-size:41.6px;
+    }
+}
